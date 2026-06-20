@@ -1,0 +1,14 @@
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\bin\Debug\net10.0\AtividadePraticaIV.exe
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\bin\Debug\net10.0\AtividadePraticaIV.deps.json
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\bin\Debug\net10.0\AtividadePraticaIV.runtimeconfig.json
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\bin\Debug\net10.0\AtividadePraticaIV.dll
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\bin\Debug\net10.0\AtividadePraticaIV.pdb
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\AtividadePraticaIV.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\AtividadePraticaIV.AssemblyInfoInputs.cache
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\AtividadePraticaIV.AssemblyInfo.cs
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\AtividadePraticaIV.csproj.CoreCompileInputs.cache
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\AtividadePraticaIV.dll
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\refint\AtividadePraticaIV.dll
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\AtividadePraticaIV.pdb
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\AtividadePraticaIV.genruntimeconfig.cache
+C:\Users\mathe\OneDrive\Desktop\AtividadePraticaIV\obj\Debug\net10.0\ref\AtividadePraticaIV.dll
